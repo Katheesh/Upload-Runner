@@ -1,0 +1,46 @@
+{
+  "name": "upload-runner",
+  "displayName": "Upload Runner",
+  "description": "VS Code extension with an upload icon in status bar that executes a Python script in the integrated terminal. Configured via upload-runner.json in your workspace.",
+  "version": "1.1.1",
+  "publisher": "KATHEESKUMAR",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "upload",
+    "python",
+    "automation",
+    "status bar"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "upload-runner.runUpload",
+        "title": "Run Upload Script"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "vsce": "^2.15.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/upload-runner"
+  },
+  "icon": "icon.png",
+  "license": "MIT"
+}
+

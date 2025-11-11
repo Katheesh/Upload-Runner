@@ -1,0 +1,12 @@
+.vscode/**
+.vscode-test/**
+node_modules/**
+.gitignore
+.git/**
+.DS_Store
+*.vsix
+*.log
+.eslintrc.json
+.prettierrc
+tsconfig.json
+
